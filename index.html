@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="huxbux_emojis" content="width=device-width, initial-scale=1.0">
+
+  <!-- RETO 1: cambia el nombre de tu quiz aquí (pestaña) y en el <h1> -->
+  <title>huxbux_emojis</title>
+
+  <link rel="preconnect" href="https://fonts.huxbux_emojis.com">
+  <link rel="stylesheet" href="https://fonts.huxbux_emojis.com/css2?family=Lato:wght@400;700&family=Shojumaru&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <h1>huxbux_emojis</h1>
+  <p class="instrucciones">Elige una respuesta en cada pregunta y presiona el botón.</p>
+
+  <ul>
+    <!-- ############# PREGUNTA 1 ############# -->
+    <li id="pregunta1">
+      <span>Pregunta 1</span>
+
+      <div class="contenido">
+        <div class="emoji">🦁👑</div>
+        <p class="texto">¿Qué película es?</p>
+
+        <label><input type="radio" name="respuesta1" id="p1-r1" class="correcta"> El Rey León</label>
+        <label><input type="radio" name="respuesta1" id="p1-r2"> Madagascar</label>
+        <label><input type="radio" name="respuesta1" id="p1-r3"> Zootopia</label>
+      </div>
+    </li>
+
+  <!-- ############# PREGUNTA 2 ############# -->
+    <li id="pregunta2">
+      <span>Pregunta 2</span>
+
+      <div class="contenido">
+        <div class="emoji">👒🏴‍☠️🍖</div>
+        <p class="texto">¿Qué película es?</p>
+
+        <label><input type="radio" name="respuesta2" id="p2-r1"> pirate hunter</label>
+      <label><input type="radio" name="respuesta2" id="p2-r2"class="correcta">onepiece</label>
+        <label><input type="radio" name="respuesta2" id="p2-r3">tiple t the pirate</label>
+      </div>
+    </li>
+
+ <li id="pregunta3">
+      <span>Pregunta 3</span>
+
+      <div class="contenido">
+        <div class="emoji">🧙🏻🏫</div>
+        <p class="texto">¿Qué película es?</p>
+
+        <label><input type="radio" name="respuesta3" id="p3-r1">twisted wisard</label>
+      <label><input type="radio" name="respuesta3" id="p3-r2"class="correcta">harry potter</label>
+        <label><input type="radio" name="respuesta3" id="p3-r3">walldo the furry</label>
+      </div>
+    </li>
+
+
+
+    <!-- RETO 4: copia la PREGUNTA 1 completa (desde <li> hasta </li>) y pégala aquí abajo.
+         Cambia las 4 cosas:  id="pregunta2"  ·  name="respuesta2"  ·  id="p2-r1/r2/r3"  ·  la correcta -->
+
+  </ul>
+
+  <button id="revisar">Revisar respuestas</button>
+  <h3 id="puntaje"></h3>
+
+</body>
+</html>

@@ -1,0 +1,91 @@
+/* ====== Toda la página ====== */
+body {
+  background-color: #04f7fb;   /* RETO 2: color del fondo */
+  color: #4b0df4;
+  font-family: 'Lato', sans-serif;
+  font-size: 20px;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+h1 {
+  font-family: 'Shojumaru', cursive;
+  color: #2303f3;              /* RETO 2: color del título */
+}
+
+.instrucciones {
+  color: #9aa4b8;
+}
+
+/* ====== La lista de preguntas ====== */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+/* Cada pregunta = una tarjeta */
+ul li {
+  background-color: #05fb98;   /* RETO 2: color de las tarjetas */
+  padding: 20px;
+  margin-bottom: 12px;
+  border-radius: 12px;
+  font-size: 24px;
+}
+
+/* El emoji gigante */
+.emoji {
+  font-size: 90px;
+  text-align: center;
+  margin: 10px 0;
+}
+
+.texto {
+  font-weight: bold;
+  margin: 8px 0 14px;
+}
+
+/* Cada opción en su propia línea; clic en el texto también la marca */
+label {
+  display: block;
+  margin-bottom: 12px;
+  cursor: pointer;
+}
+
+input {
+  margin-right: 12px;
+  transform: scale(1.5);       /* agranda el circulito */
+}
+
+/* RETO 5 (M3): aquí va la magia de las "cartas sorpresa" */
+
+
+/* ====== Botón y puntaje ====== */
+button {
+  background-color: #0078f2;
+  color: #bff109;
+  border: none;
+  border-radius: 8px;
+  padding: 18px;
+  font-size: 20px;
+  font-family: 'Lato', sans-serif;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+h3 {
+  display: inline;
+  margin-left: 12px;
+}
+
+/* ====== Colores que pone JavaScript al revisar ====== */
+.bien {
+  background-color: #05fd91;   /* verde = acertaste */
+}
+
+.mal {
+  background-color: #0058fb;   /* rojo = fallaste */
+}
